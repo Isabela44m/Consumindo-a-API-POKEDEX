@@ -1,78 +1,43 @@
-
 <!DOCTYPE html>
 <html lang="pt-BR">
     <head>
-        <title>PokéCards - Tipo Fogo</title>
         <meta charset="UTF-8"/>
-        <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-
-        <link rel="stylesheet" href="../css/global.css"/>
-        <link rel="stylesheet" href="../css/cards.css"/>
-        <link rel="stylesheet" href="../css/temas.css"/>
-
-        <script src="../js/api.js" defer></script>
+        <title>Pokémon</title>
+        <link rel="stylesheet" href="../css/fogo.css"/>
     </head>
-
-    <body class="tema-fogo">
-
+    <body>
         <header>
-            <h1>PokéCards TCG</h1>
-            <p>Explore as cartas dos Pokémon do tipo Fogo!</p>
+            <section id="logo">
+                <img src="../img/logo.png" alt="logo"/>
+            </section>
+            <section id="links">
+                <a href="../index.html">Início</a>
+                <a href="fogo.html">Fogo</a>
+                <a href="agua.html">Água</a>
+                <a href="planta.html">Planta</a>
+                <a href="terra.html">Terra</a>
+            </section>
         </header>
-
-        <nav>
-            <a href="../index.html">Início</a>
-            <a href="fogo.html">Fogo</a>
-            <a href="agua.html">Água</a>
-            <a href="terra.html">Terra</a>
-            <a href="planta.html">Planta</a>
-            <a href="../equipe.html">Equipe</a>
-        </nav>
-
         <main>
-            <section id="conteiner-titulo-lista">
-
-                <h2 id="titulo-lista">Pokémon do tipo Fogo</h2>
-
-                <p>Conheça os Pokémon que dominam o poder das chamas!</p>
-
-                <p id="resposta"></p>
-
-                <ul id="lista-pokemon"></ul>
-
+            <section id="introducao">
+                <article id="intro-txt">
+                    <h1>Pokémon do Tipo Fogo</h1>
+                    <p> Conheça os Pokémon que dominam o poder das chamas!</p>
+                    <p>Os Pokémon do tipo Fogo são conhecidos por sua energia, força e ataques poderosos. </p>
+                    <p>Com habilidades relacionadas ao calor e às chamas, eles são capazes de enfrentar grandes desafios e surpreender seus adversários.</p>
+        
+                </article>
+                 <img src="../img/charizard.png" alt="charizard"/>   
+                
             </section>
 
-            <template id="modelo-pokemon">
-                <li class="card-pokemon">
+            
 
-                    <section class="card-capa">
-                        <img alt=""/>
-                    </section>
-
-                    <section class="card-conteudo">
-
-                        <h3 class="nome"></h3>
-
-                        <p><strong>Número:</strong> <span class="numero"></span></p>
-
-                        <p><strong>Tipo:</strong> <span class="tipo"></span></p>
-
-                        <p><strong>Altura:</strong> <span class="altura"></span></p>
-
-                        <p><strong>Peso:</strong> <span class="peso"></span></p>
-
-                        <p><strong>HP:</strong> <span class="hp"></span></p>
-
-                    </section>
-
-                </li>
-            </template>
 
         </main>
-
         <footer>
-            <p>PokéCards TCG - Projeto Integrador Final</p>
+            <p> © Pokecards</p>
         </footer>
-
     </body>
+
 </html>
