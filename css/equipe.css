@@ -1,0 +1,228 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background:rgb(255, 255, 255);    
+    color:aliceblue
+}
+
+header{
+    padding: 20px;
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    background: linear-gradient(to right,rgb(10, 52, 222), rgb(3, 0, 44));
+    width: 100%;
+    height: 70px;
+
+}
+header img{
+    width: 120px;
+    height:70px;
+}
+
+#links{
+    display: flex;
+    flex-direction: row;
+    gap:10px;
+}
+
+#links a{
+    text-decoration: none;
+    color: aliceblue;
+    font-weight:500;
+    
+}
+
+#links a:hover{
+color: rgb(229, 226, 157);
+}
+
+h2{
+    color: rgb(0, 0, 0);
+    font-weight: 700;
+     font-size: 30px;
+     font-family:sans-serif;
+}
+h1{
+    
+   font-family:sans-serif;
+    font-weight: 700;
+    font-size: 50px;
+}
+
+#introducao{
+    background: linear-gradient(to right,rgb(66, 39, 243), rgb(9, 1, 72));
+    padding: 20px;
+    display:flex;
+    justify-content: space-between;
+    height: 200px;
+    
+}
+
+#introducao img{
+    width: 400px;
+    height: 400px;
+
+
+}
+#intro-txt h1{
+    margin-bottom: 20px;
+}
+#intro-txt{
+    display: flex;
+    flex-direction: column;
+
+}
+#intro-a{
+    margin-top: 30px;
+}
+#introducao a{
+    color:aliceblue;
+    background: linear-gradient(to right,rgb(66, 39, 243), rgb(17, 2, 133));
+    padding: 20px;
+    text-decoration: none;
+    padding: 15px;
+    border-radius: 25px;
+    border:2px solid rgb(243, 232, 165);
+    
+}
+#introducao a:hover{
+background-color: rgb(0, 79, 197);
+color:rgb(229, 226, 157);
+}
+
+p{
+    font-size: 18px;
+}
+
+
+
+ h3{
+    font-weight: 600;
+     font-size: 20px;
+     color: black;
+     margin-bottom: 5px;
+}
+#nos{
+padding: 20px;
+}
+#nos-galeria{
+    margin-top: 20px;
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    flex-wrap: wrap;
+   
+}
+
+#nos-galeria img{
+     width: 100px;
+     height: 100px;
+     border-radius: 50px;
+     object-fit: cover;
+}
+.equipe{
+    width: 45%;
+    background-color: rgb(161, 170, 234);
+    padding: 10px;
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+.equipe:hover {
+    transform: scale(1.05);
+}
+
+
+
+
+#card2{
+    background-color: rgb(66, 128, 223);
+     padding: 20px;
+    border-radius: 10px;
+    line-height: 1.5;
+    text-align: left;
+    width: 18%;
+    transition: 0.3s;
+}
+#card2:hover {
+    transform: scale(1.05);
+}
+
+
+#card3{
+    background-color: rgb(204, 124, 32);
+    padding: 20px;
+    border-radius: 10px;
+    line-height: 1.5;
+    text-align: left;
+    width: 18%;
+     transition: 0.3s;
+}
+#card3:hover {
+    transform: scale(1.05);
+}
+#card4{
+    background-color: rgb(11, 211, 81);
+    padding: 20px;
+    border-radius: 10px;
+    line-height: 1.5;
+    text-align: left;
+    width: 18%;
+    transition: 0.3s;
+
+}
+#card4:hover {
+    transform: scale(1.05);
+}
+
+
+#tecnologias{
+    padding: 20px;
+    padding: 20px;
+    margin: 20px;
+   
+}
+
+
+#tecno-card{
+    margin-top: 20px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+.tec{
+    color: black;
+    background-color: rgb(161, 170, 234);
+    padding: 20px;
+    width: 25%;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+.tec:hover {
+    transform: scale(1.05);
+}
+
+
+
+footer{
+    padding: 20px;
+    align-items: center;
+    text-align: center;
+    background: linear-gradient(to right,rgb(39, 10, 222), rgb(3, 0, 44));
+    font-weight: 500;
+   
+}
+#categoria a{
+    color: rgb(255, 255, 255);
+}
+#categoria a:hover{
+    color: rgb(255, 234, 0);
+}
