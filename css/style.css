@@ -3,6 +3,11 @@
     margin: 0;
     box-sizing: border-box;
 }
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background: linear-gradient(to right,rgb(144, 171, 213), rgb(135, 162, 238));
+    color:aliceblue
+}
 
 header{
     padding: 20px;
@@ -10,26 +15,217 @@ header{
     justify-content: space-between;
     background-color: rgb(0, 172, 120);
     align-items: center;
+    background: linear-gradient(to right,rgb(39, 10, 222), rgb(3, 0, 44));
+     width: 100%;
+    height: 70px;
+
 }
 header img{
-    width: 160px;
-    height:80px;
+    width: 120px;
+    height:70px;
 }
+
 #links{
     display: flex;
     flex-direction: row;
     gap:10px;
 }
 
+#links a{
+    text-decoration: none;
+    color:rgb(255, 221, 0);
+
+}
+
+#links a:hover{
+color: aliceblue;
+}
+
+h2{
+    color: rgb(255, 221, 0);
+     font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-weight: 600;
+     font-size: 30px;
+}
+h1{
+    color: rgb(255, 221, 0);
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-weight: 600;
+    font-size: 50px;
+}
+
 #introducao{
-    background-color: aquamarine;
+    background: linear-gradient(to right,rgb(10, 166, 222), rgb(99, 116, 241));
     padding: 20px;
     display:flex;
     justify-content: space-between;
+    margin: 20px;
+    border-radius: 20px;
+    border:2px solid rgb(255, 221, 0);
 }
 
 #introducao img{
     width: 100%;
     height: 300px;
 
+}
+#intro-txt h1{
+    margin-bottom: 20px;
+}
+#intro-txt{
+    display: flex;
+    flex-direction: column;
+
+}
+#intro-a{
+    margin-top: 30px;
+}
+#introducao a{
+    color:aliceblue;
+    text-decoration: none;
+    background-color:rgb(255, 201, 4);
+    padding: 15px;
+    border-radius: 10px;
+    
+}
+#introducao a:hover{
+background-color: rgb(0, 79, 197);
+color: rgb(255, 201, 4);
+}
+
+
+
+#categoria{
+    padding: 20px;
+    background: linear-gradient(to right,rgb(10, 166, 222), rgb(99, 116, 241));
+    padding: 20px;
+    margin: 20px;
+    border-radius: 20px;
+    border:2px solid rgb(255, 221, 0);
+
+}
+
+#categoria-card{
+    margin-top: 20px;
+    display: flex;
+    flex-direction: row;
+    justify-content:space-between;
+    flex-wrap: wrap;
+}
+
+ h3{
+    font-weight: 600;
+     font-size: 20px;
+
+}
+
+#card1{
+    background-color: rgb(233, 128, 37);
+    padding: 20px;
+    border-radius: 10px;
+    line-height: 1.5;
+    text-align: left;
+    width: 18%;
+    transition: 0.3s;
+}
+#card1:hover {
+    transform: scale(1.05);
+}
+.card-txt{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+.card-txt img{
+    width: 50px;
+    height: 50px;
+}
+#card2{
+    background-color: rgb(26, 98, 208);
+     padding: 20px;
+    border-radius: 10px;
+    line-height: 1.5;
+    text-align: left;
+    width: 18%;
+    transition: 0.3s;
+}
+#card2:hover {
+    transform: scale(1.05);
+}
+
+
+#card3{
+    background-color: rgb(187, 105, 12);
+    padding: 20px;
+    border-radius: 10px;
+    line-height: 1.5;
+    text-align: left;
+    width: 18%;
+     transition: 0.3s;
+}
+#card3:hover {
+    transform: scale(1.05);
+}
+#card4{
+    background-color: rgb(0, 180, 63);
+    padding: 20px;
+    border-radius: 10px;
+    line-height: 1.5;
+    text-align: left;
+    width: 18%;
+    transition: 0.3s;
+
+}
+#card4:hover {
+    transform: scale(1.05);
+}
+
+
+#tecnologias{
+    padding: 20px;
+    background: linear-gradient(to right,rgb(10, 166, 222), rgb(99, 116, 241));
+    padding: 20px;
+    margin: 20px;
+    border-radius: 20px;
+    border:2px solid rgb(255, 221, 0);
+
+}
+
+
+#tecno-card{
+    margin-top: 20px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+.tec{
+    background-color: rgb(0, 0, 167);
+    padding: 20px;
+    width: 25%;
+    border-radius: 10px;
+    height: 100px;
+    transition: 0.3s;
+}
+.tec:hover {
+    transform: scale(1.05);
+}
+h3{
+
+}
+
+
+footer{
+    padding: 20px;
+    align-items: center;
+    text-align: center;
+    background: linear-gradient(to right,rgb(39, 10, 222), rgb(3, 0, 44));
+   
+}
+#categoria a{
+    color: antiquewhite;
+}
+#categoria a:hover{
+    color: rgb(255, 234, 0);
 }
