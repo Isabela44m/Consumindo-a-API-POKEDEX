@@ -43,14 +43,14 @@ color: aliceblue;
 
 h2{
     color: rgb(255, 221, 0);
-     font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
-    font-weight: 600;
+    font-weight: 700;
      font-size: 30px;
+     font-family:sans-serif;
 }
 h1{
     color: rgb(255, 221, 0);
-    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
-    font-weight: 600;
+   font-family:sans-serif;
+    font-weight: 700;
     font-size: 50px;
 }
 
@@ -211,9 +211,7 @@ color: rgb(255, 201, 4);
 .tec:hover {
     transform: scale(1.05);
 }
-h3{
 
-}
 
 
 footer{
@@ -221,6 +219,7 @@ footer{
     align-items: center;
     text-align: center;
     background: linear-gradient(to right,rgb(39, 10, 222), rgb(3, 0, 44));
+    color: rgb(255, 234, 0);
    
 }
 #categoria a{
