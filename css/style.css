@@ -5,18 +5,20 @@
 }
 body{
     font-family:Arial, Helvetica, sans-serif;
-    background: linear-gradient(to right,rgb(144, 171, 213), rgb(135, 162, 238));
+    background:rgb(255, 255, 255);    
     color:aliceblue
+}
+p{
+    font-size: 18px;
 }
 
 header{
     padding: 20px;
     display:flex;
     justify-content: space-between;
-    background-color: rgb(0, 172, 120);
     align-items: center;
-    background: linear-gradient(to right,rgb(39, 10, 222), rgb(3, 0, 44));
-     width: 100%;
+    background: linear-gradient(to right,rgb(10, 52, 222), rgb(3, 0, 44));
+    width: 100%;
     height: 70px;
 
 }
@@ -33,35 +35,33 @@ header img{
 
 #links a{
     text-decoration: none;
-    color:rgb(255, 221, 0);
-
+    color: aliceblue;
+    font-weight:500;
+    
 }
 
 #links a:hover{
-color: aliceblue;
+color: rgb(229, 226, 157);
 }
 
 h2{
-    color: rgb(255, 221, 0);
+    color: rgb(0, 0, 0);
     font-weight: 700;
      font-size: 30px;
      font-family:sans-serif;
 }
 h1{
-    color: rgb(255, 221, 0);
+    
    font-family:sans-serif;
     font-weight: 700;
     font-size: 50px;
 }
 
 #introducao{
-    background: linear-gradient(to right,rgb(10, 166, 222), rgb(99, 116, 241));
+    background: linear-gradient(to right,rgb(66, 39, 243), rgb(9, 1, 72));
     padding: 20px;
     display:flex;
     justify-content: space-between;
-    margin: 20px;
-    border-radius: 20px;
-    border:2px solid rgb(255, 221, 0);
 }
 
 #introducao img{
@@ -82,35 +82,36 @@ h1{
 }
 #introducao a{
     color:aliceblue;
+    background: linear-gradient(to right,rgb(66, 39, 243), rgb(17, 2, 133));
+    padding: 20px;
     text-decoration: none;
-    background-color:rgb(255, 201, 4);
     padding: 15px;
-    border-radius: 10px;
+    border-radius: 25px;
+    border:2px solid rgb(243, 232, 165);
     
 }
 #introducao a:hover{
 background-color: rgb(0, 79, 197);
-color: rgb(255, 201, 4);
+color:rgb(229, 226, 157);
 }
 
 
 
 #categoria{
     padding: 20px;
-    background: linear-gradient(to right,rgb(10, 166, 222), rgb(99, 116, 241));
-    padding: 20px;
     margin: 20px;
-    border-radius: 20px;
-    border:2px solid rgb(255, 221, 0);
-
+    
 }
 
+
 #categoria-card{
+    
     margin-top: 20px;
     display: flex;
     flex-direction: row;
     justify-content:space-between;
     flex-wrap: wrap;
+    color: rgb(255, 255, 255);
 }
 
  h3{
@@ -120,7 +121,7 @@ color: rgb(255, 201, 4);
 }
 
 #card1{
-    background-color: rgb(233, 128, 37);
+    background-color: rgb(243, 135, 40);
     padding: 20px;
     border-radius: 10px;
     line-height: 1.5;
@@ -142,7 +143,7 @@ color: rgb(255, 201, 4);
     height: 50px;
 }
 #card2{
-    background-color: rgb(26, 98, 208);
+    background-color: rgb(66, 128, 223);
      padding: 20px;
     border-radius: 10px;
     line-height: 1.5;
@@ -156,7 +157,7 @@ color: rgb(255, 201, 4);
 
 
 #card3{
-    background-color: rgb(187, 105, 12);
+    background-color: rgb(204, 124, 32);
     padding: 20px;
     border-radius: 10px;
     line-height: 1.5;
@@ -168,7 +169,7 @@ color: rgb(255, 201, 4);
     transform: scale(1.05);
 }
 #card4{
-    background-color: rgb(0, 180, 63);
+    background-color: rgb(11, 211, 81);
     padding: 20px;
     border-radius: 10px;
     line-height: 1.5;
@@ -184,12 +185,9 @@ color: rgb(255, 201, 4);
 
 #tecnologias{
     padding: 20px;
-    background: linear-gradient(to right,rgb(10, 166, 222), rgb(99, 116, 241));
     padding: 20px;
     margin: 20px;
-    border-radius: 20px;
-    border:2px solid rgb(255, 221, 0);
-
+   
 }
 
 
@@ -201,17 +199,19 @@ color: rgb(255, 201, 4);
     flex-wrap: wrap;
 }
 .tec{
-    background-color: rgb(0, 0, 167);
+    
+    background-color: rgb(161, 170, 234);
     padding: 20px;
     width: 25%;
     border-radius: 10px;
-    height: 100px;
     transition: 0.3s;
 }
 .tec:hover {
     transform: scale(1.05);
 }
-
+.tec h3{
+    color:black
+}
 
 
 footer{
@@ -219,11 +219,11 @@ footer{
     align-items: center;
     text-align: center;
     background: linear-gradient(to right,rgb(39, 10, 222), rgb(3, 0, 44));
-    color: rgb(255, 234, 0);
+    font-weight: 500;
    
 }
 #categoria a{
-    color: antiquewhite;
+    color: rgb(255, 255, 255);
 }
 #categoria a:hover{
     color: rgb(255, 234, 0);
