@@ -8,9 +8,7 @@ body{
     background:rgb(255, 255, 255);    
     color:aliceblue
 }
-p{
-    font-size: 18px;
-}
+
 
 header{
     padding: 20px;
@@ -30,7 +28,7 @@ header img{
 #links{
     display: flex;
     flex-direction: row;
-    gap:10px;
+    gap:20px;
 }
 
 #links a{
@@ -42,6 +40,25 @@ header img{
 
 #links a:hover{
 color: rgb(229, 226, 157);
+}
+
+
+
+.logo-link{
+    align-items: center;
+    padding: 8px;
+    display: flex;
+    flex-direction: row;
+    gap:5px;
+    
+}
+.logo-link:hover{
+     border:2px solid rgb(243, 232, 165);
+     border-radius: 20px;
+}
+.logo-link img{
+    height: 15px;
+    width: 15px;
 }
 
 h2{
