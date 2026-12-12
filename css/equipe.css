@@ -27,9 +27,11 @@ header img{
 #links{
     display: flex;
     flex-direction: row;
-    gap:10px;
+    gap:20px;
 }
-
+p{
+    font-size: 18px;
+}
 #links a{
     text-decoration: none;
     color: aliceblue;
@@ -39,6 +41,22 @@ header img{
 
 #links a:hover{
 color: rgb(229, 226, 157);
+}
+.logo-link{
+    align-items: center;
+    padding: 8px;
+    display: flex;
+    flex-direction: row;
+    gap:5px;
+    
+}
+.logo-link:hover{
+     border:2px solid rgb(243, 232, 165);
+     border-radius: 20px;
+}
+.logo-link img{
+    height: 15px;
+    width: 15px;
 }
 
 h2{
@@ -108,7 +126,7 @@ p{
      margin-bottom: 5px;
 }
 #nos{
-padding: 20px;
+padding: 40px;
 }
 #nos-galeria{
     margin-top: 20px;
@@ -127,7 +145,7 @@ padding: 20px;
 }
 .equipe{
     width: 45%;
-    background-color: rgb(161, 170, 234);
+    background-color: rgb(181, 188, 245);
     padding: 10px;
     display: flex;
     flex-direction: row;
@@ -142,76 +160,6 @@ padding: 20px;
 
 
 
-#card2{
-    background-color: rgb(66, 128, 223);
-     padding: 20px;
-    border-radius: 10px;
-    line-height: 1.5;
-    text-align: left;
-    width: 18%;
-    transition: 0.3s;
-}
-#card2:hover {
-    transform: scale(1.05);
-}
-
-
-#card3{
-    background-color: rgb(204, 124, 32);
-    padding: 20px;
-    border-radius: 10px;
-    line-height: 1.5;
-    text-align: left;
-    width: 18%;
-     transition: 0.3s;
-}
-#card3:hover {
-    transform: scale(1.05);
-}
-#card4{
-    background-color: rgb(11, 211, 81);
-    padding: 20px;
-    border-radius: 10px;
-    line-height: 1.5;
-    text-align: left;
-    width: 18%;
-    transition: 0.3s;
-
-}
-#card4:hover {
-    transform: scale(1.05);
-}
-
-
-#tecnologias{
-    padding: 20px;
-    padding: 20px;
-    margin: 20px;
-   
-}
-
-
-#tecno-card{
-    margin-top: 20px;
-    display: flex;
-    flex-direction: row;
-    justify-content: space-between;
-    flex-wrap: wrap;
-}
-.tec{
-    color: black;
-    background-color: rgb(161, 170, 234);
-    padding: 20px;
-    width: 25%;
-    border-radius: 10px;
-    transition: 0.3s;
-}
-.tec:hover {
-    transform: scale(1.05);
-}
-
-
-
 footer{
     padding: 20px;
     align-items: center;
@@ -220,9 +168,10 @@ footer{
     font-weight: 500;
    
 }
-#categoria a{
+#nos a{
+    line-height: 1.5;
     color: rgb(255, 255, 255);
 }
-#categoria a:hover{
+#nos a:hover{
     color: rgb(255, 234, 0);
 }

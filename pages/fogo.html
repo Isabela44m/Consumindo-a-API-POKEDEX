@@ -2,67 +2,92 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
     <head>
-        <title>PokéCards - Tipo Fogo</title>
         <meta charset="UTF-8"/>
-        <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-
-        <link rel="stylesheet" href="../css/global.css"/>
-        <link rel="stylesheet" href="../css/cards.css"/>
-        <link rel="stylesheet" href="../css/temas.css"/>
-
-        <script src="../js/api.js" defer></script>
+        <title>Pokémon</title>
+        <link rel="stylesheet" href="../css/fogo.css"/>
+        <script src="../js/fogo.js" defer></script>
     </head>
 
-    <body class="tema-fogo">
-
+    <body>
         <header>
-            <h1>PokéCards TCG</h1>
-            <p>Explore as cartas dos Pokémon do tipo Fogo!</p>
+            <section id="logo">
+                <img src="../img/logo.png" alt="logo"/>
+            </section>
+            <section id="links">
+                <section class="logo-link">
+                    <img src="../img/logoI.png" alt="logo Inicio"/>
+                    <a href="../index.html">Início</a>
+                </section>
+                <section class="logo-link">
+                    <img src="../img/logof.png" alt="logo fogo"/>
+                    <a href="fogo.html">Fogo</a>
+                </section>
+                <section class="logo-link">
+                     <img src="../img/logoA.png" alt="logo Aogo"/>
+                    <a href="agua.html">Água</a>
+                </section>
+                <section class="logo-link">
+                    <img src="../img/logoT.png" alt="logo Terra"/>
+                    <a href="terra.html">Terra</a>
+                </section>
+                <section class="logo-link">
+                    <img src="../img/logoP.png" alt="logo Planta"/>
+                    <a href="planta.html">Planta</a>
+                </section>
+                
+            </section>
         </header>
 
-        <nav>
-            <a href="../index.html">Início</a>
-            <a href="fogo.html">Fogo</a>
-            <a href="agua.html">Água</a>
-            <a href="terra.html">Terra</a>
-            <a href="planta.html">Planta</a>
-            <a href="../equipe.html">Equipe</a>
-        </nav>
-
         <main>
-            <section id="conteiner-titulo-lista">
+            <section id="introducao">
+                <article id="intro-txt">
+                    <h1>Pokémon do Tipo Fogo</h1>
 
-                <h2 id="titulo-lista">Pokémon do tipo Fogo</h2>
+                    <p>Conheça os Pokémon que dominam o poder das chamas!</p>
 
-                <p>Conheça os Pokémon que dominam o poder das chamas!</p>
+                    <p>Os Pokémon do tipo Fogo são conhecidos por sua energia, força e ataques poderosos.</p>
+
+                    <p>Com habilidades relacionadas ao calor e às chamas, eles são capazes de enfrentar grandes desafios e surpreender seus adversários.</p>
+                </article>
+
+                <section>
+                    <img src="../img/charizard.png" alt="charizard"/>
+                </section>
+            </section>
+
+            <section id="colecao">
+                <h2>Cartas de Pokémon</h2>
 
                 <p id="resposta"></p>
 
-                <ul id="lista-pokemon"></ul>
-
+                <ul id="lista-pokemons"></ul>
             </section>
 
             <template id="modelo-pokemon">
-                <li class="card-pokemon">
+                <li class="carta-pokemon">
 
-                    <section class="card-capa">
-                        <img alt=""/>
+                    <section class="cabecalho">
+                        <h3 class="nome"></h3>
+                        <p class="numero"></p>
                     </section>
 
-                    <section class="card-conteudo">
+                    <section class="imagem">
+                        <img class="imagem-pokemon" alt=""/>
+                    </section>
 
-                        <h3 class="nome"></h3>
+                    <section class="tipos"></section>
 
-                        <p><strong>Número:</strong> <span class="numero"></span></p>
+                    <section class="medidas">
+                        <p>Altura: <span class="altura"></span> m</p>
+                        <p>Peso: <span class="peso"></span> kg</p>
+                    </section>
 
-                        <p><strong>Tipo:</strong> <span class="tipo"></span></p>
+                    <section class="atributos">
+                        <p>HP: <span class="hp"></span></p>
 
-                        <p><strong>Altura:</strong> <span class="altura"></span></p>
-
-                        <p><strong>Peso:</strong> <span class="peso"></span></p>
-
-                        <p><strong>HP:</strong> <span class="hp"></span></p>
-
+                        <section class="barra-status">
+                            <section class="barra-hp"></section>
+                        </section>
                     </section>
 
                 </li>
@@ -71,8 +96,7 @@
         </main>
 
         <footer>
-            <p>PokéCards TCG - Projeto Integrador Final</p>
+            <p>© Pokecards</p>
         </footer>
-
     </body>
 </html>

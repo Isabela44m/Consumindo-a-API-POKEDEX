@@ -1,4 +1,4 @@
-REQUISITOS FUCIONAIS
+![alt text](image.png)REQUISITOS FUCIONAIS
 RF01	Consultar a PokéAPI para obter Pokémon por tipo elemental.
 RF02	Exibir pelo menos seis cartas em cada página elemental.
 RF03	Apresentar nome, número e imagem oficial de cada Pokémon.

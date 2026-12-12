@@ -1,28 +1,102 @@
+
 <!DOCTYPE html>
 <html lang="pt-BR">
     <head>
         <meta charset="UTF-8"/>
         <title>Pokémon</title>
-        <link rel="stylesheet" href="css/style.css"/>
+        <link rel="stylesheet" href="../css/terra.css"/>
+        <script src="../js/terra.js" defer></script>
     </head>
+
     <body>
-        <header>
+       <header>
             <section id="logo">
-                <h2>Pokemón</h2>
+                <img src="../img/logo.png" alt="logo"/>
             </section>
-            <section>
-                <a href="fogo.html">Fogo</a>
-                <a href="agua.html">Água</a>
-                <a href="planta.html">Planta</a>
-                <a href="terra.html">Terra</a>
+            <section id="links">
+                <section class="logo-link">
+                    <img src="../img/logoI.png" alt="logo Inicio"/>
+                    <a href="../index.html">Início</a>
+                </section>
+                <section class="logo-link">
+                    <img src="../img/logof.png" alt="logo fogo"/>
+                    <a href="fogo.html">Fogo</a>
+                </section>
+                <section class="logo-link">
+                     <img src="../img/logoA.png" alt="logo Aogo"/>
+                    <a href="agua.html">Água</a>
+                </section>
+                <section class="logo-link">
+                    <img src="../img/logoT.png" alt="logo Terra"/>
+                    <a href="terra.html">Terra</a>
+                </section>
+                <section class="logo-link">
+                    <img src="../img/logoP.png" alt="logo Planta"/>
+                    <a href="planta.html">Planta</a>
+                </section>
+                
             </section>
         </header>
+
         <main>
+            <section id="introducao">
+                <article id="intro-txt">
+                    <h1>Pokémon do Tipo Terra</h1>
+
+                    <p>Conheça os Pokémon que dominam a força do solo!</p>
+
+                    <p>Os Pokémon do tipo Terra são conhecidos por sua resistência e conexão com o ambiente terrestre.</p>
+
+                    <p>Com habilidades relacionadas à terra, areia e rochas, eles apresentam características únicas e estratégias poderosas nas batalhas.</p>
+                </article>
+
+                <section>
+                    <img src="../img/Sandslash.png" alt="Sandslash"/>
+                </section>
+            </section>
+
+            <section id="colecao">
+                <h2>Cartas de Pokémon</h2>
+
+                <p id="resposta"></p>
+
+                <ul id="lista-pokemons"></ul>
+            </section>
+
+            <template id="modelo-pokemon">
+                <li class="carta-pokemon">
+
+                    <section class="cabecalho">
+                        <h3 class="nome"></h3>
+                        <p class="numero"></p>
+                    </section>
+
+                    <section class="imagem">
+                        <img class="imagem-pokemon" alt=""/>
+                    </section>
+
+                    <section class="tipos"></section>
+
+                    <section class="medidas">
+                        <p>Altura: <span class="altura"></span> m</p>
+                        <p>Peso: <span class="peso"></span> kg</p>
+                    </section>
+
+                    <section class="atributos">
+                        <p>HP: <span class="hp"></span></p>
+
+                        <section class="barra-status">
+                            <section class="barra-hp"></section>
+                        </section>
+                    </section>
+
+                </li>
+            </template>
 
         </main>
-        <footer>
 
+        <footer>
+            <p>© Pokecards</p>
         </footer>
     </body>
-
 </html>
