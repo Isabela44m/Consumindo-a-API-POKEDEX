@@ -27,7 +27,7 @@ header img{
 #links{
     display: flex;
     flex-direction: row;
-    gap:10px;
+    gap:20px;
 }
 p{
     font-size: 18px;
