@@ -171,8 +171,8 @@ h3{
 }
 
 #nos-galeria .linkdeacesso img{
-    width: 15px;
-    height: 15px;
+    width: 18px;
+    height: 18px;
 }
 
 footer{
@@ -189,5 +189,10 @@ footer{
 }
 
 #nos a:hover{
-    color: rgb(255, 234, 0);
+    color: rgb(255, 247, 162);
+}
+spam {
+    font-weight: 600;
+    color: rgb(67, 5, 155);
+    margin-bottom: 10px;
 }
