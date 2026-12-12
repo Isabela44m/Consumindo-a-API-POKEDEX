@@ -133,13 +133,14 @@ p{
 }
 
 #colecao h2 {
+    text-align: left;
     margin-bottom: 30px;
 }
 
 /* Lista de Pokémon */
 #lista-pokemons {
     display: flex;
-    justify-content: space-around;
+    justify-content:space-between;
     flex-wrap: wrap;
     gap: 30px;
    
