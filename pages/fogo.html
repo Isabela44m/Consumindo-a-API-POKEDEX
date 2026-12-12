@@ -1,15 +1,19 @@
+
 <!DOCTYPE html>
 <html lang="pt-BR">
     <head>
         <meta charset="UTF-8"/>
         <title>Pokémon</title>
         <link rel="stylesheet" href="../css/fogo.css"/>
+        <script src="../js/fogo.js" defer></script>
     </head>
+
     <body>
         <header>
             <section id="logo">
                 <img src="../img/logo.png" alt="logo"/>
             </section>
+
             <section id="links">
                 <a href="../index.html">Início</a>
                 <a href="fogo.html">Fogo</a>
@@ -18,26 +22,66 @@
                 <a href="terra.html">Terra</a>
             </section>
         </header>
+
         <main>
             <section id="introducao">
                 <article id="intro-txt">
                     <h1>Pokémon do Tipo Fogo</h1>
-                    <p> Conheça os Pokémon que dominam o poder das chamas!</p>
-                    <p>Os Pokémon do tipo Fogo são conhecidos por sua energia, força e ataques poderosos. </p>
+
+                    <p>Conheça os Pokémon que dominam o poder das chamas!</p>
+
+                    <p>Os Pokémon do tipo Fogo são conhecidos por sua energia, força e ataques poderosos.</p>
+
                     <p>Com habilidades relacionadas ao calor e às chamas, eles são capazes de enfrentar grandes desafios e surpreender seus adversários.</p>
-        
                 </article>
-                 <img src="../img/charizard.png" alt="charizard"/>   
-                
+
+                <section>
+                    <img src="../img/charizard.png" alt="charizard"/>
+                </section>
             </section>
 
-            
+            <section id="colecao">
+                <h2>Cartas de Pokémon</h2>
 
+                <p id="resposta"></p>
+
+                <ul id="lista-pokemons"></ul>
+            </section>
+
+            <template id="modelo-pokemon">
+                <li class="carta-pokemon">
+
+                    <section class="cabecalho">
+                        <h3 class="nome"></h3>
+                        <p class="numero"></p>
+                    </section>
+
+                    <section class="imagem">
+                        <img class="imagem-pokemon" alt=""/>
+                    </section>
+
+                    <section class="tipos"></section>
+
+                    <section class="medidas">
+                        <p>Altura: <span class="altura"></span> m</p>
+                        <p>Peso: <span class="peso"></span> kg</p>
+                    </section>
+
+                    <section class="atributos">
+                        <p>HP: <span class="hp"></span></p>
+
+                        <section class="barra-status">
+                            <section class="barra-hp"></section>
+                        </section>
+                    </section>
+
+                </li>
+            </template>
 
         </main>
+
         <footer>
-            <p> © Pokecards</p>
+            <p>© Pokecards</p>
         </footer>
     </body>
-
 </html>

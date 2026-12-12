@@ -14,7 +14,7 @@ header{
     display:flex;
     justify-content: space-between;
     align-items: center;
-    background: linear-gradient(to right,rgb(10, 17, 222), rgb(32, 0, 128));
+    background: linear-gradient(to right,rgb(10, 144, 222), rgb(0, 51, 192));
     width: 100%;
     height: 70px;
 
@@ -55,10 +55,13 @@ h1{
 }
 
 #introducao{
-    background: linear-gradient(to right,rgb(39, 141, 243), rgb(1, 25, 72));
+    background-size: cover;
+    background-position: center;
     padding: 20px;
     display:flex;
     justify-content: space-between;
+    gap:20px;
+    background-image: url("../img/fundoAgua2.png");
     
 }
 
@@ -106,53 +109,128 @@ p{
      color: black;
      margin-bottom: 5px;
 }
-#nos{
-padding: 40px;
+/*novo*/
+
+/* Seção das cartas */
+#colecao {
+    padding: 40px;
+    text-align: center;
 }
-#nos-galeria{
-    margin-top: 20px;
+
+#colecao h2 {
+    margin-bottom: 30px;
+}
+
+/* Lista de Pokémon */
+#lista-pokemons {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 30px;
+    
+}
+
+/* Cartas */
+.carta-pokemon {
+    background: linear-gradient(to right,rgb(8, 226, 255), rgb(2, 100, 212));
+    border: 4px solid rgb(255, 217, 0);
+    border-radius: 20px;
+    padding: 15px;
+    color: rgb(255, 255, 255);
+    width: 25%;
+}
+
+/* Cabeçalho da carta */
+.cabecalho {
+     color: white;
     display: flex;
     justify-content: space-between;
-    gap: 30px;
-    flex-wrap: wrap;
-   
+    align-items: center;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
 }
 
-#nos-galeria img{
-     width: 100px;
-     height: 100px;
-     border-radius: 50px;
-     object-fit: cover;
+
+.nome {
+     color: white;
 }
-.equipe{
-    width: 45%;
-    background-color: rgb(161, 170, 234);
+
+/* Imagem */
+.imagem {
+    background: rgb(129, 189, 254);
+    border-radius: 15px;
+    margin: 15px ;
     padding: 10px;
+    border: 4px solid #83b1ea;
+}
+
+.imagem-pokemon {
+    width: 100%;
+    height: 200px;
+}
+
+/* Tipos */
+.tipos {
     display: flex;
     flex-direction: row;
-    gap: 20px;
-    border-radius: 10px;
-    transition: 0.3s;
-}
-.equipe:hover {
-    transform: scale(1.05);
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 15px ;
 }
 
+.tipos span {
+    border:2px solid white;
+    color: white;
+    padding: 7px 15px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: bold;
+}
 
+/* Medidas */
+.medidas {
+    display: flex;
+    gap:30px;
+    margin: 15px ;
+}
 
+.medidas p {
+    font-size: 18px;
+    color: rgb(255, 255, 255);
+}
 
+/* HP */
+.atributos {
+    padding: 12px;
+    text-align: left;
+    
+}
+
+/* Barra de HP */
+.barra-status {
+    width: 100%;
+    height: 12px;
+    background: rgb(220, 220, 220);
+    border-radius: 20px;
+    margin-top: 8px;
+   
+}
+.hp{
+     color: white;
+}
+.barra-hp {
+    height: 12px;
+    background: linear-gradient(to right, rgb(109, 218, 251), rgb(0, 128, 255));
+    border-radius: 20px;
+     border:2px solid white;
+}
+.atributos p {
+    font-weight: bold;
+    color: white;
+}
 footer{
     padding: 20px;
     align-items: center;
     text-align: center;
-  background: linear-gradient(to right,rgb(10, 17, 222), rgb(32, 0, 128));
-    font-weight: 500;
+   background: linear-gradient(to right,rgb(10, 144, 222), rgb(0, 51, 192));
    
-}
-#nos a{
-    line-height: 1.5;
-    color: rgb(255, 255, 255);
-}
-#nos a:hover{
-    color: rgb(255, 234, 0);
 }

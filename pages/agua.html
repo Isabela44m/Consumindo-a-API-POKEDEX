@@ -1,15 +1,18 @@
+
 <!DOCTYPE html>
 <html lang="pt-BR">
     <head>
         <meta charset="UTF-8"/>
         <title>Pokémon</title>
         <link rel="stylesheet" href="../css/agua.css"/>
+        <script src="../js/agua.js" defer></script>
     </head>
     <body>
         <header>
             <section id="logo">
                 <img src="../img/logo.png" alt="logo"/>
             </section>
+
             <section id="links">
                 <a href="../index.html">Início</a>
                 <a href="fogo.html">Fogo</a>
@@ -18,6 +21,7 @@
                 <a href="terra.html">Terra</a>
             </section>
         </header>
+
         <main>
             <section id="introducao">
                 <article id="intro-txt">
@@ -26,17 +30,52 @@
                     <p>Os Pokémon do tipo Água se destacam por sua versatilidade e habilidades relacionadas aos rios, mares e oceanos.</p>
                     <p>Com ataques poderosos e grande diversidade, esses Pokémon mostram que a água pode ser tão tranquila quanto imprevisível.</p>
                 </article>
-                 <img src="../img/vaporean.png" alt="Vaporean"/>   
-                
+
+                <section>
+                    <img src="../img/vaporean.png" alt="Vaporeon"/>
+                </section>
             </section>
 
-            
+            <section id="colecao">
+                <h2>Cartas de Pokémon</h2>
+                <p id="resposta"></p>
 
+                <ul id="lista-pokemons"></ul>
+            </section>
 
+            <template id="modelo-pokemon">
+                <li class="carta-pokemon">
+
+                    <section class="cabecalho">
+                        <h3 class="nome"></h3>
+                        <p class="numero"></p>
+                    </section>
+
+                    <section class="imagem">
+                        <img class="imagem-pokemon" src="" alt=""/>
+                    </section>
+
+                    <section class="tipos"></section>
+
+                    <section class="medidas">
+                        <p>Altura: <span class="altura"></span> m</p>
+                        <p>Peso: <span class="peso"></span> kg</p>
+                    </section>
+
+                    <section class="atributos">
+                        <p>HP: <span class="hp"></span></p>
+
+                        <section class="barra-status">
+                            <section class="barra-hp"></section>
+                        </section>
+                    </section>
+
+                </li>
+            </template>
         </main>
+
         <footer>
-            <p> © Pokecards</p>
+            <p>© Pokecards</p>
         </footer>
     </body>
-
 </html>
